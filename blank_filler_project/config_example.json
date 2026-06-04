@@ -1,0 +1,58 @@
+{
+  "blank": {
+    "input_path": "blank_form.png",
+    "output_path": "filled_form.png",
+    "blur_handwriting": 0.3,
+    "auto_detect_color": true,
+    "sample_point": [
+      50,
+      50
+    ]
+  },
+  "texts": [
+    {
+      "text": "Иван Петров",
+      "x": 100,
+      "y": 50,
+      "font_name": "arial.ttf",
+      "font_size": 14,
+      "style": "printed",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "rotation": 0
+    },
+    {
+      "text": "30.01.1990",
+      "x": 100,
+      "y": 100,
+      "font_name": "arial.ttf",
+      "font_size": 12,
+      "style": "printed",
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 255
+    },
+    {
+      "text": "Подпись",
+      "x": 300,
+      "y": 200,
+      "font_name": "cursive.ttf",
+      "font_size": 16,
+      "style": "handwriting",
+      "color": [
+        0,
+        0,
+        100
+      ],
+      "opacity": 200,
+      "rotation": -5
+    }
+  ]
+}

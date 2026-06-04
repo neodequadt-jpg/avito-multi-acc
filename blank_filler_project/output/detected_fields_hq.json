@@ -1,0 +1,138 @@
+{
+  "template": "samples/blank_form_hq.png",
+  "fields": [
+    {
+      "name": "APPLICATION",
+      "x": 350,
+      "y": 49,
+      "confidence": 0.95,
+      "original_text": "APPLICATION"
+    },
+    {
+      "name": "FORM",
+      "x": 727,
+      "y": 49,
+      "confidence": 0.95,
+      "original_text": "FORM"
+    },
+    {
+      "name": "Full",
+      "x": 82,
+      "y": 165,
+      "confidence": 0.96,
+      "original_text": "Full"
+    },
+    {
+      "name": "Name:",
+      "x": 139,
+      "y": 165,
+      "confidence": 0.96,
+      "original_text": "Name:"
+    },
+    {
+      "name": "Date",
+      "x": 82,
+      "y": 245,
+      "confidence": 0.96,
+      "original_text": "Date"
+    },
+    {
+      "name": "of",
+      "x": 153,
+      "y": 245,
+      "confidence": 0.96,
+      "original_text": "of"
+    },
+    {
+      "name": "Birth:",
+      "x": 190,
+      "y": 245,
+      "confidence": 0.95,
+      "original_text": "Birth:"
+    },
+    {
+      "name": "Email",
+      "x": 82,
+      "y": 325,
+      "confidence": 0.95,
+      "original_text": "Email"
+    },
+    {
+      "name": "Address:",
+      "x": 162,
+      "y": 325,
+      "confidence": 0.96,
+      "original_text": "Address:"
+    },
+    {
+      "name": "Phone",
+      "x": 82,
+      "y": 405,
+      "confidence": 0.96,
+      "original_text": "Phone"
+    },
+    {
+      "name": "Number:",
+      "x": 175,
+      "y": 405,
+      "confidence": 0.95,
+      "original_text": "Number:"
+    },
+    {
+      "name": "Home",
+      "x": 82,
+      "y": 485,
+      "confidence": 0.96,
+      "original_text": "Home"
+    },
+    {
+      "name": "Address:",
+      "x": 166,
+      "y": 485,
+      "confidence": 0.95,
+      "original_text": "Address:"
+    },
+    {
+      "name": "Job",
+      "x": 79,
+      "y": 565,
+      "confidence": 0.96,
+      "original_text": "Job"
+    },
+    {
+      "name": "Title:",
+      "x": 131,
+      "y": 565,
+      "confidence": 0.95,
+      "original_text": "Title:"
+    },
+    {
+      "name": "Company",
+      "x": 81,
+      "y": 645,
+      "confidence": 0.96,
+      "original_text": "Company"
+    },
+    {
+      "name": "Name:",
+      "x": 216,
+      "y": 645,
+      "confidence": 0.96,
+      "original_text": "Name:"
+    },
+    {
+      "name": "Signature",
+      "x": 102,
+      "y": 771,
+      "confidence": 0.96,
+      "original_text": "Signature"
+    },
+    {
+      "name": "Date",
+      "x": 477,
+      "y": 775,
+      "confidence": 0.96,
+      "original_text": "Date"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "template": "samples/blank_form.png",
+  "fields": [
+    {
+      "name": "Nacnopt",
+      "x": 35,
+      "y": 864,
+      "confidence": 0.64,
+      "original_text": "Nacnopt"
+    }
+  ]
+}

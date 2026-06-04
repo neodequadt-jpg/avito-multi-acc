@@ -1,0 +1,4 @@
+full_name,date_of_birth,email_address,phone_number,home_address,job_title,company_name
+Ivan Petrov,30.01.1990,ivan@example.com,+7 999 123-45-67,"Moscow, Lenin St. 5",Software Engineer,Tech Corp LLC
+Maria Sidorova,15.05.1985,maria@example.com,+7 999 234-56-78,"Saint Petersburg, Nevsky Ave 10",UX Designer,Design Studio
+Peter Ivanov,20.03.1995,peter@example.com,+7 999 345-67-89,"Kazan, Victory Square 15",Project Manager,Management Corp
